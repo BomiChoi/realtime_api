@@ -1,0 +1,11 @@
+{
+  "name": "realtime-weather-dust",
+  "version": "1.0.0",
+  "description": "우리동네 날씨 실시간 파악 & 미세먼지 알림판",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx serve ."
+  },
+  "license": "MIT"
+}

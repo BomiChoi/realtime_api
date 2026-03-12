@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>우리동네 날씨 & 미세먼지</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🏠 우리동네 날씨 & 미세먼지</h1>
+
+    <!-- 날씨 카드 -->
+    <div class="weather-card">
+      <div class="weather-main">
+        <span id="weather-icon">--</span>
+        <div class="weather-temp">
+          <span id="temperature">--°C</span>
+          <span id="weather-desc">로딩 중...</span>
+        </div>
+      </div>
+      <div class="weather-details">
+        <span id="feels-like">체감 --°C</span>
+        <span id="humidity">습도 --%</span>
+        <span id="wind">바람 -- km/h</span>
+        <span id="precipitation">강수 -- mm</span>
+      </div>
+    </div>
+
+    <!-- 미세먼지 카드 -->
+    <div class="dust-section">
+      <div id="pm10"  class="dust-card">미세먼지 (PM10) 로딩 중...</div>
+      <div id="pm25"  class="dust-card">초미세먼지 (PM2.5) 로딩 중...</div>
+      <span id="station-name"></span>
+    </div>
+
+    <!-- 상태 & 버튼 -->
+    <p id="status" class="status">데이터를 불러오는 중입니다...</p>
+    <button id="refresh-btn">🔄 새로고침</button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
